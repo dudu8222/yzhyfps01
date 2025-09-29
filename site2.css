@@ -1,0 +1,245 @@
+/* Custom properties - Keeping the professional Blue/Grey/White theme */
+:root {
+    --primary-color: #bbdefb; /* Light Blue for main accents */
+    --secondary-color: #64b5f6; /* Medium Blue for subtle highlights/borders */
+    --dark-bg: #101720; 
+    --light-text: #e0e7ee; 
+    --medium-grey: #4a5c73;
+    --card-bg: #1c2733; 
+    --hover-shadow: rgba(187, 222, 251, 0.4); 
+    --font-family: 'Montserrat', sans-serif;
+}
+
+/* Global Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    background-image: radial-gradient(rgba(224, 231, 238, 0.04) 1px, transparent 0);
+    background-size: 50px 50px;
+    /* REDUCED SIZE: Reverting to standard base font size */
+    font-size: 16px; 
+    text-align: center;
+}
+
+.service-card {
+    text-align: left;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* --- HERO SECTION (Header) --- */
+.hero-section {
+    position: relative;
+    /* REDUCED SIZE: Shorter hero section */
+    height: 75vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.95)), 
+                      url("https://cdn.discordapp.com/attachments/987006328771854448/1421131771294257242/file_00000000b2d061fb8d84e053037efa9e.png?ex=68d7eb99&is=68d69a19&hm=0952c23a4dc564ffe2692644ef823f6d70e07f3d23143303881684c268adc143&");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-bottom: 8px solid var(--primary-color); /* Thinner line */
+}
+
+.hero-content h1 {
+    /* REDUCED SIZE: Smaller title */
+    font-size: 5em; 
+    color: var(--primary-color);
+    text-shadow: 0 0 20px var(--hover-shadow);
+    letter-spacing: 10px;
+    animation: fadeInDown 1s ease-out;
+}
+
+.hero-content .tagline {
+    /* REDUCED SIZE: Smaller tagline */
+    font-size: 1.8em; 
+    margin-bottom: 40px; 
+    color: var(--light-text);
+}
+
+.cta-button {
+    /* REDUCED SIZE: Smaller button padding */
+    padding: 15px 40px; 
+    font-size: 1em; 
+    animation: pulse 2s infinite ease-in-out;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.08); /* Less aggressive pop */
+    box-shadow: 0 8px 30px rgba(100, 181, 246, 1);
+}
+
+/* --- STATS SECTION --- */
+.stats-section {
+    /* REDUCED SIZE: Less padding */
+    padding: 50px 20px; 
+}
+
+.stat-item h2 {
+    /* REDUCED SIZE: Smaller numbers */
+    font-size: 4em; 
+}
+
+.stat-item p {
+    /* REDUCED SIZE: Smaller labels */
+    font-size: 1.2em; 
+}
+
+/* --- SERVICES SECTION (Pricing) --- */
+.services-section {
+    /* REDUCED SIZE: Less vertical space */
+    padding: 100px 20px; 
+}
+
+.services-section h2 {
+    /* REDUCED SIZE: Smaller heading */
+    font-size: 3.5em; 
+    margin-bottom: 70px;
+    border-bottom: 4px solid var(--primary-color);
+    padding-bottom: 15px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    /* REDUCED SIZE: Smaller gap between cards */
+    gap: 40px; 
+    flex-wrap: wrap; 
+    max-width: 1400px; /* Slightly smaller max width */
+    margin: 0 auto;
+}
+
+.service-card {
+    /* REDUCED SIZE: Smaller card padding and width */
+    padding: 40px; 
+    width: 380px; 
+    transition: all 0.4s ease-in-out; /* Smoother transition */
+}
+
+.service-card:hover {
+    transform: scale(1.05); /* Less aggressive pop */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+}
+
+.service-card h3 {
+    /* REDUCED SIZE: Smaller plan title */
+    font-size: 2.5em; 
+}
+
+.price {
+    /* REDUCED SIZE: Smaller price font */
+    font-size: 5em; 
+    margin: 15px 0 25px 0;
+}
+
+.description {
+    /* REDUCED SIZE: Smaller description text */
+    font-size: 1em; 
+    padding-bottom: 15px;
+    min-height: 40px; /* Adjusted min-height */
+}
+
+.features-list li {
+    /* REDUCED SIZE: Less spacing in feature list */
+    padding: 12px 0; 
+    font-size: 1em;
+}
+
+.select-button {
+    /* REDUCED SIZE: Smaller button padding */
+    padding: 15px; 
+    font-size: 1em;
+}
+
+.select-button:hover {
+    transform: scale(1.02); /* Very subtle pop */
+}
+
+
+/* --- Animation Keyframes (Kept the same) --- */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(187, 222, 251, 0.5); }
+    70% { box-shadow: 0 0 0 20px rgba(187, 222, 251, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(187, 222, 251, 0); }
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translate3d(0, -20%, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* --- Plan Specific Styles (Kept the same) --- */
+
+/* FREE Plan */
+.free-plan { border-left: 6px solid var(--medium-grey); background-color: #263240; }
+.free-plan .price { color: var(--light-text); }
+.free-plan .price span { color: var(--medium-grey); }
+.free-plan .features-list li:before { content: "✓"; color: var(--medium-grey); }
+.free-plan .select-button { background-color: var(--medium-grey); color: var(--light-text); }
+.free-plan .select-button:hover { background-color: #6a7c91; transform: scale(1.02); }
+
+/* SIMPLE Plan */
+.simple-plan { border-left: 6px solid var(--secondary-color); background-color: var(--card-bg); }
+.simple-plan .price { color: var(--primary-color); }
+.simple-plan .price span { color: var(--secondary-color); }
+.simple-plan .features-list li:before { content: "➔"; color: var(--secondary-color); }
+.simple-plan .select-button { background-color: var(--secondary-color); color: var(--dark-bg); }
+.simple-plan .select-button:hover { background-color: #90caf9; transform: scale(1.02); }
+
+/* ADVANCED Plan */
+.advanced-plan { 
+    border-left: 6px solid var(--primary-color); 
+    background-color: #263240; 
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 0 0 20px var(--hover-shadow); /* Slightly weaker glow */
+}
+.advanced-plan .price { color: var(--primary-color); }
+.advanced-plan .price span { color: var(--primary-color); }
+.advanced-plan .features-list li:before { content: "⚡"; color: var(--primary-color); }
+.advanced-plan .select-button { background-color: var(--primary-color); color: var(--dark-bg); }
+.advanced-plan .select-button:hover { background-color: #90caf9; transform: scale(1.02); }
+
+
+/* FOOTER */
+footer {
+    background-color: #0b1118;
+    /* REDUCED SIZE: Smaller footer padding */
+    padding: 30px; 
+    border-top: 5px solid var(--secondary-color);
+    font-size: 1em;
+    text-align: center;
+}
+
+/* Media Queries (Adjusted for the new base sizes) */
+@media (max-width: 1350px) {
+    /* Reduced the width threshold before stacking */
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (min-width: 1351px) {
+    .card-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
